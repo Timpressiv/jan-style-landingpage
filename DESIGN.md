@@ -137,7 +137,7 @@ Full pill, `--gold-bright` fill with dark ink text (primary) or transparent with
 Opaque `--bg-panel` on `--radius-lg` (or `--radius-md` for the trust strip), 1px hairline border, soft shadow. Services cards are full links to Treatwell; hover lifts the card, shifts it to `--bg-panel-2`, and fades in a "Bei Treatwell buchen →" affordance.
 
 ### Avatars (team)
-Circle, 84px standard / 100px for the two lead stylists (Jan, Falah — brighter gold ring, not a filled gold disc this round, to stay matte). Real photos (6 of 7 team members, sourced from the salon's own Treatwell profile, self-hosted at `assets/team/`) fill the circle; the one team member without a Treatwell photo (Ali) keeps a typographic initial — never a fabricated photo. Whole card is a link to Treatwell (see PRODUCT.md: Treatwell has no per-stylist deep link, so every team and service card intentionally points to the same general listing URL).
+Circle, 84px standard / 100px for the two lead stylists (Jan, Fahd — brighter gold ring, not a filled gold disc this round, to stay matte). Real photos from the salon's own Treatwell profile, self-hosted at `assets/team/`, fill the circle; a team member without a Treatwell photo gets a typographic initial (`.person__initial`) — never a fabricated photo. Whole card is a link to Treatwell (see PRODUCT.md: Treatwell has no per-stylist deep link, so every team and service card intentionally points to the same general listing URL).
 
 ### Watermark (signature component)
 `position: fixed` full-viewport flex container centered on the real logo image, `opacity: 0.08`, `filter: grayscale(1) brightness(1.9) blur(0.5px)`. Present on every page (index, Impressum, Datenschutz) via the same markup fragment, immediately after `<body>`. See the two Named Rules above before changing any of its values.
@@ -158,4 +158,4 @@ A second, un-dimmed rendition of the logo (`.hero__mark`, `clamp(150px, 19vw, 23
 - **Don't** raise the watermark opacity without re-checking it over real body text; "visible in the hero" is not the same test.
 - **Don't** add `backdrop-filter`/`filter`/`transform`/`perspective` to `.site-header` (breaks the mobile nav — see Elevation & Depth).
 - **Don't** reintroduce a glowing/animated gold gradient (round 1's failure mode) or a fully light page (round 2's rejected direction).
-- **Don't** fabricate a team photo for Ali or anyone else without a real Treatwell photo.
+- **Don't** fabricate a team photo for anyone without a real Treatwell photo.

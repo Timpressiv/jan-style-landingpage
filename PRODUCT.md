@@ -30,7 +30,7 @@ A full-service, family-friendly hair salon and barbershop in Kaltenkirchen that 
 - Opening hours: Mo–Fr 09:00–19:00, Sa 09:00–18:00, closed Sundays (source: Treatwell listing; must be confirmed by client before publishing and kept easy to edit).
 - All bookings and reviews currently run exclusively through Treatwell — the salon has no independent booking system. Primary CTA throughout the page must route to the Treatwell booking page: https://www.treatwell.de/ort/jan-style/
 - Payment at the salon: cash or card (updated 2026-09-10 per client; the page's contact section states this directly).
-- Multi-person team confirmed via Treatwell (first names, individually bookable, each with their own rating): Jan, Falah, Reza, Mirela, Ben, Bahast, Ali.
+- Team as listed on Treatwell (checked 2026-12-11): Jan, Fahd, Bahast, Reza, Mirela, Olga, Bilo, Gule (Bilo and Gule have no rating yet). Treatwell also lists one profile named only "B" without a photo (103 reviews, the former count of "Ben"); left off the page pending client confirmation.
 
 ## Capabilities and Constraints
 
@@ -64,7 +64,7 @@ A full-service, family-friendly hair salon and barbershop in Kaltenkirchen that 
 
 - Treatwell listing (https://www.treatwell.de/ort/jan-style/) confirms: address, hours, service categories with starting prices, 4.9★ aggregate rating across 4,543 reviews, and a named multi-person team each with individual ratings/specialty tags (e.g., Jan: Professionell, Sympathisch, Freundlich, Gründlich).
 - A handful of real, attributable customer review excerpts were observed on Treatwell (e.g., praise for Jan's and Falah's work) — may be used as short, verbatim/attributed quotes if desired, not paraphrased into invented testimonials.
-- Team photos: real profile photos for 6 of 7 stylists (Jan, Falah, Bahast, Reza, Ben, Mirela) were sourced directly from the salon's own Treatwell business profile (small 68×68 CDN thumbnails, downloaded and self-hosted at `assets/team/<name>.jpg` — the CDN only serves that fixed thumbnail size, larger sizes 404). Ali has no photo on Treatwell either, so the team grid keeps a typographic initial monogram for Ali only — never fabricate a photo for them. No interior or work photos supplied yet; do not fabricate those.
+- Team photos: real 68×68 thumbnails from the salon's own Treatwell profile for all 8 listed team members, self-hosted at `assets/team/<name>.jpg` (the CDN only serves that size). Never fabricate a photo; a member without one gets the typographic initial. No interior or work photos supplied yet.
 - Logo: real files in place and wired into the site (see Brand Commitments).
 
 ## Product Principles
